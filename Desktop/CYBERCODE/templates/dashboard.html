@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NetBill ISP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2><i class="fa-solid fa-wifi"></i>NetBill ISP</h2>
+
+        <ul>
+            <li><a href="dashboard.html" class="active"><i class="fa-solid fa-gauge"></i>Dashboard</a></li>
+            <li><a href="pages/customers.html"><i class="fa-solid fa-users"></i>Customers</a></li>
+            <li><a href="pages/packages.html"><i class="fa-solid fa-box"></i>Packages</a></li>
+            <li><a href="pages/billing.html"><i class="fa-solid fa-file-invoice-dollar"></i>Billing</a></li>
+            <li><a href="pages/reports.html"><i class="fa-solid fa-chart-line"></i>Reports</a></li>
+            <li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1><i class="fa-solid fa-gauge"></i>Dashboard</h1>
+
+        <!-- Summary Cards -->
+        <div class="report-cards">
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                <div>
+                    <h3>Total Customers</h3>
+                    <p class="report-number" data-target="250">0</p>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div>
+                    <h3>Active Customers</h3>
+                    <p class="report-number" data-target="220">0</p>
+                </div>
+            </div>
+
+            <div class="report-card unpaid-card">
+                <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div>
+                    <h3>Expired Customers</h3>
+                    <p class="report-number" data-target="30">0</p>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-coins"></i></div>
+                <div>
+                    <h3>Today's Revenue</h3>
+                    <p class="report-number" data-target="12000" data-prefix="KES ">KES 0</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Revenue Chart -->
+        <div class="table-container chart-card">
+            <h2><i class="fa-solid fa-chart-area"></i> Revenue Trend (Last 6 Months)</h2>
+            <canvas id="revenueChart" height="90"></canvas>
+        </div>
+
+        <!-- Recent Payments -->
+        <div class="table-container">
+
+            <h2><i class="fa-solid fa-clock-rotate-left"></i> Recent Payments</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Amount</th>
+                        <th>Method</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Mwangi</td>
+                        <td>KES 3,000</td>
+                        <td><span class="badge badge-mpesa">M-Pesa</span></td>
+                        <td>20/06/2026</td>
+                    </tr>
+                    <tr>
+                        <td>Mary Wanjiku</td>
+                        <td>KES 2,500</td>
+                        <td><span class="badge badge-cash">Cash</span></td>
+                        <td>20/06/2026</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="quick-links">
+            <a href="pages/customers.html" class="quick-link-card"><i class="fa-solid fa-user-plus"></i>Add Customer</a>
+            <a href="pages/billing.html" class="quick-link-card"><i class="fa-solid fa-money-bill-wave"></i>Record Payment</a>
+            <a href="pages/packages.html" class="quick-link-card"><i class="fa-solid fa-box-open"></i>Add Package</a>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

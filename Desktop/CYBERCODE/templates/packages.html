@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages - NetBill ISP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2><i class="fa-solid fa-wifi"></i>NetBill ISP</h2>
+
+        <ul>
+            <li><a href="../dashboard.html"><i class="fa-solid fa-gauge"></i>Dashboard</a></li>
+            <li><a href="customers.html"><i class="fa-solid fa-users"></i>Customers</a></li>
+            <li><a href="packages.html" class="active"><i class="fa-solid fa-box"></i>Packages</a></li>
+            <li><a href="billing.html"><i class="fa-solid fa-file-invoice-dollar"></i>Billing</a></li>
+            <li><a href="reports.html"><i class="fa-solid fa-chart-line"></i>Reports</a></li>
+            <li><a href="../index.html"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1><i class="fa-solid fa-box"></i>Package Management</h1>
+
+        <!-- Add Package Form -->
+        <div class="form-container">
+
+            <h2><i class="fa-solid fa-circle-plus"></i> Add Package</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Package Name</label>
+                    <input type="text" placeholder="e.g. Standard">
+                </div>
+
+                <div class="form-group">
+                    <label>Speed (Mbps)</label>
+                    <input type="number" placeholder="e.g. 10">
+                </div>
+
+                <div class="form-group">
+                    <label>Monthly Price (KES)</label>
+                    <input type="number" placeholder="e.g. 3500">
+                </div>
+
+                <button type="submit"><i class="fa-solid fa-floppy-disk"></i> Save Package</button>
+
+            </form>
+
+        </div>
+
+        <!-- Package Table -->
+        <div class="table-container">
+
+            <h2><i class="fa-solid fa-list"></i> All Packages</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Package Name</th>
+                        <th>Speed</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><i class="fa-solid fa-bolt package-icon"></i> Basic</td>
+                        <td>5 Mbps</td>
+                        <td>KES 2,000</td>
+                        <td>
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><i class="fa-solid fa-bolt package-icon"></i> Standard</td>
+                        <td>10 Mbps</td>
+                        <td>KES 3,500</td>
+                        <td>
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><i class="fa-solid fa-bolt package-icon"></i> Premium</td>
+                        <td>20 Mbps</td>
+                        <td>KES 6,000</td>
+                        <td>
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

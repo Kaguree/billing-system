@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - NetBill ISP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2><i class="fa-solid fa-wifi"></i>NetBill ISP</h2>
+
+        <ul>
+            <li><a href="../dashboard.html"><i class="fa-solid fa-gauge"></i>Dashboard</a></li>
+            <li><a href="customers.html"><i class="fa-solid fa-users"></i>Customers</a></li>
+            <li><a href="packages.html"><i class="fa-solid fa-box"></i>Packages</a></li>
+            <li><a href="billing.html"><i class="fa-solid fa-file-invoice-dollar"></i>Billing</a></li>
+            <li><a href="reports.html" class="active"><i class="fa-solid fa-chart-line"></i>Reports</a></li>
+            <li><a href="../index.html"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1><i class="fa-solid fa-chart-line"></i>Reports</h1>
+
+        <!-- Summary Cards -->
+        <div class="report-cards">
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-coins"></i></div>
+                <div>
+                    <h3>Today's Revenue</h3>
+                    <p class="report-number" data-target="12000" data-prefix="KES ">KES 0</p>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                <div>
+                    <h3>Monthly Revenue</h3>
+                    <p class="report-number" data-target="350000" data-prefix="KES ">KES 0</p>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div>
+                    <h3>Active Customers</h3>
+                    <p class="report-number" data-target="220">0</p>
+                </div>
+            </div>
+
+            <div class="report-card unpaid-card">
+                <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div>
+                    <h3>Unpaid Customers</h3>
+                    <p class="report-number" data-target="30">0</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Filter -->
+        <div class="form-container">
+            <h2><i class="fa-solid fa-filter"></i> Filter Report</h2>
+
+            <form>
+                <div class="form-group">
+                    <label>Report Type</label>
+                    <select id="report-type">
+                        <option value="daily">Daily Report</option>
+                        <option value="monthly">Monthly Report</option>
+                        <option value="unpaid">Unpaid Customers</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+
+                <button type="submit"><i class="fa-solid fa-magnifying-glass-chart"></i> Generate Report</button>
+            </form>
+        </div>
+
+        <!-- Revenue Chart -->
+        <div class="table-container chart-card">
+            <h2><i class="fa-solid fa-chart-area"></i> Revenue Trend</h2>
+            <canvas id="revenueChart" height="90"></canvas>
+        </div>
+
+        <!-- Monthly Revenue Table -->
+        <div class="table-container">
+
+            <h2><i class="fa-solid fa-table-list"></i> Monthly Revenue Breakdown</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Revenue</th>
+                        <th>New Customers</th>
+                        <th>Expired Customers</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>June 2026</td>
+                        <td>KES 350,000</td>
+                        <td>20</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>May 2026</td>
+                        <td>KES 320,000</td>
+                        <td>18</td>
+                        <td>10</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <!-- Unpaid Customers Table -->
+        <div class="table-container">
+
+            <h2><i class="fa-solid fa-circle-exclamation"></i> Unpaid Customers</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Package</th>
+                        <th>Amount Due</th>
+                        <th>Days Overdue</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Mwangi</td>
+                        <td>Standard - 10 Mbps</td>
+                        <td>KES 3,500</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Peter Kamau</td>
+                        <td>Basic - 5 Mbps</td>
+                        <td>KES 2,000</td>
+                        <td>12</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

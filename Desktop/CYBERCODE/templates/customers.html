@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers - NetBill ISP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2><i class="fa-solid fa-wifi"></i>NetBill ISP</h2>
+
+        <ul>
+            <li><a href="../dashboard.html"><i class="fa-solid fa-gauge"></i>Dashboard</a></li>
+            <li><a href="customers.html" class="active"><i class="fa-solid fa-users"></i>Customers</a></li>
+            <li><a href="packages.html"><i class="fa-solid fa-box"></i>Packages</a></li>
+            <li><a href="billing.html"><i class="fa-solid fa-file-invoice-dollar"></i>Billing</a></li>
+            <li><a href="reports.html"><i class="fa-solid fa-chart-line"></i>Reports</a></li>
+            <li><a href="../index.html"><i class="fa-solid fa-right-from-bracket"></i>Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1><i class="fa-solid fa-users"></i>Customer Management</h1>
+
+        <!-- Customer Form -->
+        <div class="form-container">
+
+            <h2><i class="fa-solid fa-user-plus"></i> Add Customer</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter full name">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" placeholder="Enter phone number">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter email">
+                </div>
+
+                <div class="form-group">
+                    <label>Physical Address</label>
+                    <input type="text" placeholder="Enter address">
+                </div>
+
+                <div class="form-group">
+                    <label>Select Package</label>
+                    <select>
+                        <option>Basic - 5 Mbps</option>
+                        <option>Standard - 10 Mbps</option>
+                        <option>Premium - 20 Mbps</option>
+                    </select>
+                </div>
+
+                <button type="submit"><i class="fa-solid fa-floppy-disk"></i> Save Customer</button>
+
+            </form>
+
+        </div>
+
+        <!-- Customer Table -->
+        <div class="table-container">
+
+            <h2><i class="fa-solid fa-list"></i> All Customers</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Full Name</th>
+                        <th>Phone</th>
+                        <th>Package</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>John Mwangi</td>
+                        <td>0712345678</td>
+                        <td>Standard - 10 Mbps</td>
+                        <td><span class="badge badge-active">Active</span></td>
+                        <td>
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
